@@ -1,0 +1,23 @@
+<MyScreen>:
+    GridLayout:
+        cols:1
+        padding:10
+        spacing:10
+        Image:
+            size_hint_y:0.8
+            id:img
+        TextInput:
+            id:query
+            hint_text: "type image name  you want to search... "
+            size_hint_y:0.1
+        Button:
+            text: "search image"
+            size_hint_y:0.1
+            on_press: root.image()
+
+
+<RootWidget>:
+    MyScreen:
+        id:fist_screen
+        name:"first"
+
